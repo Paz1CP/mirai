@@ -16,8 +16,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/chrome": "0.3.7",
-    "@types/node": "^26.6.6",
+    "@types/chrome": "0.3.10",
+    "@types/node": "^26.6.11",
     "wxt": "^0.21.5"
   }
 }
